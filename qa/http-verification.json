@@ -1,0 +1,1 @@
+{"result": "PASS", "products": 5, "checks": ["Price and source links", "Static asset byte parity", "Noindex", "Private paths and missing page 404"]}

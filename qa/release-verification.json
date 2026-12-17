@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "checks": [
+    "dotnet publish win-x64",
+    "JS syntax",
+    "IIS files present",
+    "HTTP verification"
+  ]
+}

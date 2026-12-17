@@ -1,0 +1,6 @@
+src/bin/
+src/obj/
+*.log
+qa/github-receipt.json
+App_Data/
+*.user

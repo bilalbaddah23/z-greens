@@ -1,0 +1,43 @@
+{
+  "brand": "Z Greens",
+  "products": [
+    {
+      "title": "Microgreens Seeds Chia (Kit) \u2013 Z Greens",
+      "url": "https://madebynaturelb.com/shop/chia-seeds-box-z-greens/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Chia-Kit-Z-Greens.jpg",
+      "price": "15.00",
+      "file": "chia-seeds-box-z-greens.jpg"
+    },
+    {
+      "title": "Microgreens Seeds Radish (Kit) \u2013 Z Greens",
+      "url": "https://madebynaturelb.com/shop/radish-seeds-box-z-greens/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Radish-Kit-Z-Greens.jpg",
+      "price": "15.00",
+      "file": "radish-seeds-box-z-greens.jpg"
+    },
+    {
+      "title": "Microgreens Seeds Cress (Kit) \u2013 Z Greens",
+      "url": "https://madebynaturelb.com/shop/cress-seeds-box-z-greens/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Chia-Kit-Z-Greens.jpg",
+      "price": "15.00",
+      "file": "cress-seeds-box-z-greens.jpg"
+    },
+    {
+      "title": "Microgreens Seeds Arugula (Kit) \u2013 Z Greens",
+      "url": "https://madebynaturelb.com/shop/arugula-seeds-box-z-greens/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Arugula-Kit-Z-Greens.jpg",
+      "price": "15.00",
+      "file": "arugula-seeds-box-z-greens.jpg"
+    },
+    {
+      "title": "Microgreens Seeds Mix (Kit) \u2013 Z Greens",
+      "url": "https://madebynaturelb.com/shop/mixed-seeds-box-z-greens/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Radish-Kit-Z-Greens.jpg",
+      "price": "15.00",
+      "file": "mixed-seeds-box-z-greens.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-17",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=z-greens"
+}

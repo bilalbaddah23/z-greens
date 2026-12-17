@@ -1,43 +1,105 @@
 {
   "brand": "Z Greens",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=z-greens",
+  "category": "Microgreen kits",
+  "tagline": "A garden on your sill",
+  "intro": "Choose a seed kit for a sunny kitchen corner, from peppery radish to delicate cress.",
+  "about": "Z Greens makes microgreen seed kits to grow chia, radish, cress and arugula at home. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/chia-seeds-box-z-greens.jpg",
+  "story": "/images/radish-seeds-box-z-greens.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Microgreens Seeds Chia (Kit) \u2013 Z Greens",
-      "url": "https://madebynaturelb.com/shop/chia-seeds-box-z-greens/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Chia-Kit-Z-Greens.jpg",
-      "price": "15.00",
-      "file": "chia-seeds-box-z-greens.jpg"
+      "id": "microgreens-seeds-chia-kit",
+      "name": "Microgreens Seeds Chia (Kit)",
+      "collection": "Seed kits",
+      "audience": "Discover",
+      "family": "",
+      "description": "Microgreens Seeds Chia (Kit), from Z Greens. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 15.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/chia-seeds-box-z-greens.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/chia-seeds-box-z-greens/"
     },
     {
-      "title": "Microgreens Seeds Radish (Kit) \u2013 Z Greens",
-      "url": "https://madebynaturelb.com/shop/radish-seeds-box-z-greens/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Radish-Kit-Z-Greens.jpg",
-      "price": "15.00",
-      "file": "radish-seeds-box-z-greens.jpg"
+      "id": "microgreens-seeds-radish-kit",
+      "name": "Microgreens Seeds Radish (Kit)",
+      "collection": "Seed kits",
+      "audience": "Discover",
+      "family": "",
+      "description": "Microgreens Seeds Radish (Kit), from Z Greens. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 15.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/radish-seeds-box-z-greens.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/radish-seeds-box-z-greens/"
     },
     {
-      "title": "Microgreens Seeds Cress (Kit) \u2013 Z Greens",
-      "url": "https://madebynaturelb.com/shop/cress-seeds-box-z-greens/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Chia-Kit-Z-Greens.jpg",
-      "price": "15.00",
-      "file": "cress-seeds-box-z-greens.jpg"
+      "id": "microgreens-seeds-cress-kit",
+      "name": "Microgreens Seeds Cress (Kit)",
+      "collection": "Seed kits",
+      "audience": "Discover",
+      "family": "",
+      "description": "Microgreens Seeds Cress (Kit), from Z Greens. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 15.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/cress-seeds-box-z-greens.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/cress-seeds-box-z-greens/"
     },
     {
-      "title": "Microgreens Seeds Arugula (Kit) \u2013 Z Greens",
-      "url": "https://madebynaturelb.com/shop/arugula-seeds-box-z-greens/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Arugula-Kit-Z-Greens.jpg",
-      "price": "15.00",
-      "file": "arugula-seeds-box-z-greens.jpg"
+      "id": "microgreens-seeds-arugula-kit",
+      "name": "Microgreens Seeds Arugula (Kit)",
+      "collection": "Seed kits",
+      "audience": "Discover",
+      "family": "",
+      "description": "Microgreens Seeds Arugula (Kit), from Z Greens. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 15.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/arugula-seeds-box-z-greens.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/arugula-seeds-box-z-greens/"
     },
     {
-      "title": "Microgreens Seeds Mix (Kit) \u2013 Z Greens",
-      "url": "https://madebynaturelb.com/shop/mixed-seeds-box-z-greens/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/09/Microgreens-Seeds-Radish-Kit-Z-Greens.jpg",
-      "price": "15.00",
-      "file": "mixed-seeds-box-z-greens.jpg"
+      "id": "microgreens-seeds-mix-kit",
+      "name": "Microgreens Seeds Mix (Kit)",
+      "collection": "Mixed kits",
+      "audience": "Discover",
+      "family": "",
+      "description": "Microgreens Seeds Mix (Kit), from Z Greens. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 15.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/mixed-seeds-box-z-greens.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/mixed-seeds-box-z-greens/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-17",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=z-greens"
+  "services": [],
+  "branches": []
 }

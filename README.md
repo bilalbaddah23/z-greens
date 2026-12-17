@@ -1,8 +1,13 @@
 # Z Greens
-Independent catalogue demo for owner review. No affiliation or direct checkout. Product photography and USD prices from [Made by Nature](https://madebynaturelb.com/shop/?filter_brands=z-greens) on 17 December 2026. See research/prices.json for each listing. Prices and stock may change. Images belong to their respective owners. Confirm permission before commercial launch.
 
-A search by brand name and Lebanon found no matching independent official shop. This cannot exclude an unlisted site.
+A multi-page demo storefront for Z Greens, built on the WebBloom shop template (ASP.NET Core 10 Razor Pages).
 
-Run with .NET 10 using `dotnet run --project src/Storefront.csproj --urls http://127.0.0.1:6053`. The HTML is static. Update index.html and the reference catalog together, then republish with `dotnet publish src/Storefront.csproj -c Release -r win-x64 --self-contained false -o publish`.
+Pages: home, shop with search, filters and sorting, a page for every product, our story, visual diary, how to order, contact, favourites and privacy.
 
-On Windows IIS install the ASP.NET Core 10 Hosting Bundle and use deployment/Install-IIS.ps1 with -HostName and a domain you control. Configure TLS separately. The example.com hostname is a placeholder. Favourites stay in the browser.
+Products, photos and USD prices come from Z Greens's listings on Made by Nature (checked 16 December 2026). Every product has a "Buy now" button that opens it on Made by Nature. The content is in `src/Content/catalog.json`.
+
+Run locally: `dotnet run --project src/Storefront.csproj`.
+Rebuild the hosting folder: `dotnet publish src/Storefront.csproj -c Release -r win-x64 --self-contained false -o publish`.
+On Windows IIS use `deployment/Install-IIS.ps1 -HostName z-greens.duckdns.org`.
+
+Ready to deploy — 17 December 2026. Multi-page version. Live address: https://z-greens.duckdns.org/

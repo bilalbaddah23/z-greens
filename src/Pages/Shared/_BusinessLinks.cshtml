@@ -1,0 +1,35 @@
+@{
+    var contact = Shop.Settings;
+    var profile = contact.Instagram;
+    var handle = profile.TrimEnd('/').Split('/').Last();
+}
+<div class="business-links">
+    @if (profile.Length > 0)
+    {
+        <a href="@profile" target="_blank" rel="noopener noreferrer">Instagram @("@"+handle) ↗</a>
+    }
+    else
+    {
+        <span>Instagram unavailable</span>
+    }
+    @if (contact.BusinessWhatsApp.Length > 0)
+    {
+        <a href="@("https://wa.me/" + contact.BusinessWhatsApp)" target="_blank" rel="noopener noreferrer">WhatsApp +@contact.BusinessWhatsApp ↗</a>
+    }
+    @foreach (var phone in contact.BusinessPhones)
+    {
+        <a href="@("tel:" + phone)">Call @phone</a>
+    }
+    @if (contact.BusinessEmail.Length > 0)
+    {
+        <a href="@("mailto:" + contact.BusinessEmail)">Email @contact.BusinessEmail</a>
+    }
+    @if (contact.AcceptsInstagramMessages && profile.Length > 0)
+    {
+        <a href="@("https://ig.me/m/" + handle)" target="_blank" rel="noopener noreferrer">Message on Instagram ↗</a>
+    }
+    @if (!contact.HasDirectContact)
+    {
+        <span>Direct contact unavailable</span>
+    }
+</div>

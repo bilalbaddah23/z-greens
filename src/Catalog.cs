@@ -10,12 +10,18 @@ public sealed record Product {
  public string PriceLabel=>Price is decimal p?"$"+p.ToString("0.00",System.Globalization.CultureInfo.InvariantCulture):"Ask for price";
 }
 public sealed class Settings {
- public string[] GalleryImages{get;init;}=[]; public List<string> Services{get;init;}=[]; public string Brand{get;init;}=""; public string DisplayPhone{get;init;}=""; public string Phone{get;init;}="96170000000";
+ public string BusinessWhatsApp { get; init; } = "";
+ public string[] BusinessPhones { get; init; } = [];
+ public string BusinessEmail { get; init; } = "";
+ public bool AcceptsInstagramMessages { get; init; }
+ public bool HasDirectContact => BusinessWhatsApp.Length > 0 || BusinessPhones.Length > 0
+     || BusinessEmail.Length > 0 || (AcceptsInstagramMessages && Instagram.Length > 0);
+ public string[] GalleryImages{get;init;}=[]; public List<string> Services{get;init;}=[]; public string Brand{get;init;}=""; public string DisplayPhone{get;init;}=""; public string Phone{get;init;}="";
  public string Instagram{get;init;}="";
  public string Marketplace{get;init;}=""; public string Category{get;init;}="Lebanon"; public string Tagline{get;init;}=""; public string Intro{get;init;}=""; public string About{get;init;}="";
  public string ContactMode{get;init;}="whatsapp";
  public bool UsesWhatsApp=>ContactMode=="whatsapp";
- public string ContactUrl(string? message=null)=>UsesWhatsApp?"https://wa.me/"+Phone+(string.IsNullOrEmpty(message)?"":"?text="+Uri.EscapeDataString(message)):ContactMode=="marketplace"?(string.IsNullOrWhiteSpace(Instagram)?"/shop":Instagram):Instagram;
+ public string ContactUrl(string? message=null)=>UsesWhatsApp?"https://wa.me/"+Phone+(string.IsNullOrEmpty(message)?"":"?text="+Uri.EscapeDataString(message)):ContactMode=="marketplace"?(string.IsNullOrWhiteSpace(Instagram)?"/contact":Instagram):Instagram;
  public string Hours{get;init;}="Monday–Saturday · 10 AM–8 PM";
  public string Hero{get;init;}="";public string Story{get;init;}="";
  public List<Product> Products{get;init;}=[];

@@ -2,15 +2,18 @@
     var contact = Shop.Settings;
     var profile = contact.Instagram;
     var handle = profile.TrimEnd('/').Split('/').Last();
+    static string Tel(string p)
+    {
+        var d = new string(p.Where(char.IsDigit).ToArray());
+        if (d.StartsWith("961")) return "+" + d;
+        if (d.StartsWith("0")) d = d[1..];
+        return "+961" + d;
+    }
 }
 <div class="business-links">
     @if (profile.Length > 0)
     {
         <a href="@profile" target="_blank" rel="noopener noreferrer">Instagram @("@"+handle) ↗</a>
-    }
-    else
-    {
-        <span>Instagram unavailable</span>
     }
     @if (contact.BusinessWhatsApp.Length > 0)
     {
@@ -18,7 +21,7 @@
     }
     @foreach (var phone in contact.BusinessPhones)
     {
-        <a href="@("tel:" + phone)">Call @phone</a>
+        <a href="@("tel:" + Tel(phone))">Call @phone</a>
     }
     @if (contact.BusinessEmail.Length > 0)
     {
@@ -28,8 +31,8 @@
     {
         <a href="@("https://ig.me/m/" + handle)" target="_blank" rel="noopener noreferrer">Message on Instagram ↗</a>
     }
-    @if (!contact.HasDirectContact)
+    @if (profile.Length == 0 && !contact.HasDirectContact)
     {
-        <span>Direct contact unavailable</span>
+        <a href="/shop">Browse collection →</a>
     }
 </div>
